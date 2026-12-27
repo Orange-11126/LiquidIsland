@@ -1,2 +1,1 @@
-# LiquidIsland
-汉化版的LiquidIsland
+It's empty .
